@@ -1,4 +1,4 @@
-# Larizka
+# Heya i'm Larizka
 
 I build tools and side projects around Android, osu!droid, and the web.
 
